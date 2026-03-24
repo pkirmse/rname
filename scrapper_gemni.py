@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 import time
 from io import StringIO 
 import os 
-
+##test commit
 # --- CONFIGURATION ---
 # 🛠️ UPDATED BASE_URL: Now includes vl=50 (Value Min) and cnt=200 (Count)
 BASE_URL = "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=730&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=20&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&isofficer=1&iscob=1&isceo=1&ispres=1&iscoo=1&iscfo=1&isgc=1&isvp=1&isdirector=1&istenpercent=1&isother=1&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=1000&page=1"
